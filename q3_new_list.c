@@ -1,4 +1,4 @@
-#include<stdio.h>
+#include <stdio.h>
 #define vlr 3
 
 int pessoas_acima_media(float V[],int qtd,int media){
@@ -8,12 +8,13 @@ int pessoas_acima_media(float V[],int qtd,int media){
             count++;
         }
     }
-    return count;}
+    return count;
+}
 
 int main(){
     float aux,v[vlr],cont=0,soma=0,media;
     for(int i=0;i<vlr;i++){
-        printf("digite:");
+        printf("digite: ");
         scanf("%f",&aux); //guarda em aux pro -1 nao ir para o vetor
         cont++;
         if(aux==-1){
@@ -30,4 +31,5 @@ int main(){
     printf("soma:%.2f\n",soma);
     printf("media:%.2f\n",media=soma/cont);
     printf("quatidades de pessoas acima da media:%d",pessoas_acima_media(v,cont,media));
+    printf("\n")
 return 0;}
